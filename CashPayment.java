@@ -1,7 +1,4 @@
-/**
- * Pembayaran tunai. Kalau uang dari pelanggan kurang dari total,
- * objeknya langsung gagal dibuat (lempar InvalidPaymentException).
- */
+/** Pembayaran tunai. Kalau uang dari pelanggan kurang dari total, objeknya langsung gagal dibuat (lempar InvalidPaymentException).*/
 public class CashPayment extends Payment {
     private double cashReceived;  // uang yang diterima kasir
 
